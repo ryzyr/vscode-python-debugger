@@ -631,7 +631,7 @@
         ]
     },
     "extensionDependencies": [
-        "ms-python.python"
+        "creative-dev.python"
     ],
     "scripts": {
         "vscode:prepublish": "npm run package",

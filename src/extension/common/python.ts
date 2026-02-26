@@ -34,7 +34,7 @@ async function activateExtensions() {
 }
 
 async function activatePythonExtension() {
-    const extension = extensions.getExtension('ms-python.python');
+    const extension = extensions.getExtension('creative-dev.python');
     if (extension) {
         if (!extension.isActive) {
             console.log('Activating Python extension...');

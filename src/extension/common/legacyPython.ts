@@ -48,7 +48,7 @@ export interface LegacyIInterpreterDetails {
 async function legacyActivateExtension(): Promise<Extension<any> | undefined> {
     console.log('Activating Python extension...');
     activateEnvsExtension();
-    const extension = extensions.getExtension('ms-python.python');
+    const extension = extensions.getExtension('creative-dev.python');
     if (extension) {
         if (!extension.isActive) {
             await extension.activate();
