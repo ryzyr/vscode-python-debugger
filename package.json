@@ -631,7 +631,7 @@
         ]
     },
     "extensionDependencies": [
-        "creative-dev.python"
+        "scider.python"
     ],
     "scripts": {
         "vscode:prepublish": "npm run package",

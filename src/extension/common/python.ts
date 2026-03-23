@@ -34,7 +34,7 @@ async function activateExtensions() {
 }
 
 async function activatePythonExtension() {
-    const extension = extensions.getExtension('creative-dev.python');
+    const extension = extensions.getExtension('scider.python');
     if (extension) {
         if (!extension.isActive) {
             console.log('Activating Python extension...');
@@ -120,8 +120,7 @@ export async function getSettingsPythonPath(resource?: Uri): Promise<string[] | 
         if (!pyEnv.execInfo) {
             pyEnv = await api.resolveEnvironment(pyEnv.environmentPath);
             traceLog(
-                `getSettingsPythonPath: Resolved environment execInfo for '${
-                    pyEnv?.environmentPath.fsPath || 'undefined'
+                `getSettingsPythonPath: Resolved environment execInfo for '${pyEnv?.environmentPath.fsPath || 'undefined'
                 }'`,
             );
         }
@@ -135,8 +134,7 @@ export async function getSettingsPythonPath(resource?: Uri): Promise<string[] | 
 
         const runConfig = execInfo.run;
         traceLog(
-            `getSettingsPythonPath: Using executable='${runConfig.executable}' args='${
-                runConfig.args?.join(' ') || ''
+            `getSettingsPythonPath: Using executable='${runConfig.executable}' args='${runConfig.args?.join(' ') || ''
             }'`,
         );
         return runConfig.args ? [runConfig.executable, ...runConfig.args] : [runConfig.executable];

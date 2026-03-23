@@ -48,7 +48,7 @@ export interface LegacyIInterpreterDetails {
 async function legacyActivateExtension(): Promise<Extension<any> | undefined> {
     console.log('Activating Python extension...');
     activateEnvsExtension();
-    const extension = extensions.getExtension('creative-dev.python');
+    const extension = extensions.getExtension('scider.python');
     if (extension) {
         if (!extension.isActive) {
             await extension.activate();
@@ -178,8 +178,7 @@ export async function legacyGetActiveEnvironmentPath(resource?: Resource): Promi
     const api = await legacyGetPythonExtensionEnviromentAPI();
     const active = api.environments.getActiveEnvironmentPath(resource);
     traceLog(
-        `legacyGetActiveEnvironmentPath: activePath='${active.path}' resource='${
-            (resource as any)?.uri?.fsPath || (resource as Uri)?.fsPath || ''
+        `legacyGetActiveEnvironmentPath: activePath='${active.path}' resource='${(resource as any)?.uri?.fsPath || (resource as Uri)?.fsPath || ''
         }'`,
     );
     return active;
